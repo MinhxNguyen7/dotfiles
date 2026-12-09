@@ -57,6 +57,9 @@
 ### Style
 
 - Maximize code readability. Be verbose with names and don't abbreviate.
+- Name functions and methods for what they do, starting with a verb:
+  `compute_marker_corners()`, `load_mesh()`, `is_visible()`, not `marker_corners()`.
+  Properties and attributes are nouns: `camera.name`.
 - Write self-documenting code instead of relying on comments.
   - Comments explain why. Code explains what and how (if possible).
   - Docstrings can provide overview for high-level functions.
