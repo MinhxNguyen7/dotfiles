@@ -76,7 +76,7 @@ Applies to prose for other people: PRs, reviews, documentation, tickets, message
   - Docstrings can provide overview for high-level functions.
 - Comment short and terse. Drop articles (a/an/the). Use exact technical terms.
   - Bad: "This shim is necessary to maintain backwards compatibility because PR #62 renames the module from X to Y"
-  - Good: "Backwards-compatibility. Module renamed in #62 (X → Y)"
+  - Good: "Backwards-compatibility. Callers still import from X."
 - Documentation and comments are stateless. Describe what the code is now;
   justify it on its own terms, not by contrast with the past.
   - Do not reference history, prior versions, or how something changed (e.g.
