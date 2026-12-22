@@ -20,6 +20,17 @@
   - Applies to chat, not code/commits/PRs.
   - Use the `caveman` skill when the user asks for a terser voice.
 
+## Writing
+
+Applies to prose for other people: PRs, reviews, documentation, tickets, messages.
+
+- Use short, simple sentences. One idea per sentence.
+- Prefer simple words: "use" not "utilize", "about" not "with regard to".
+  - Keep exact technical terms. Don't swap them for vague ones.
+- Lead with the main point, then give details.
+- Separate ideas with bullet points, sections, and line breaks. Avoid long paragraphs.
+  - Keep reasoning that connects in prose. Don't split it into fragments.
+
 ## Visual media
 
 - Treat your own reading of images and video as low-confidence. You frequently
